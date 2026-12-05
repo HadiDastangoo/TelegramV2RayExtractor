@@ -501,7 +501,7 @@
             "vless"
         ],
         "title": "SafeNet Server \ud83d\uddfd\u06a9\u0627\u0646\u0641\u06cc\u06af \u0646\u067e\u0633\u062a\u0631 \u060c \u067e\u0631\u0648\u06a9\u0633\u06cc \u060c \u0641\u06cc\u0644\u062a\u0631\u0634\u06a9\u0646",
-        "logo": null
+        "logo": "https:\/\/raw.githubusercontent.com\/HadiDastangoo\/TelegramV2RayExtractor\/main\/channels\/assets\/SafeNet_Server.jpg"
     },
     "server444": {
         "types": [
@@ -565,8 +565,8 @@
             "vmess",
             "vless"
         ],
-        "title": "\ud835\udde9\ud835\udfd0\ud835\udde7\ud835\uddd8\ud835\uddd4\ud835\udde0 | \ud835\udc15\ud835\udc0f\ud835\udc0d",
-        "logo": "https:\/\/raw.githubusercontent.com\/HadiDastangoo\/TelegramV2RayExtractor\/main\/channels\/assets\/v2_team.jpg"
+        "title": "V2",
+        "logo": null
     },
     "v2Line": {
         "types": [
