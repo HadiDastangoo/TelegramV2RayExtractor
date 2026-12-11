@@ -1,7 +1,4 @@
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.59:443?allowInsecure=0&headerType=none&insecure=0&security=tls&sni=api.nextjobopportunityandclaimyouridealrole.com&type=tcp#🇺🇸 @ConfigsHUB • [14-1] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₇₋₃₉
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?alpn=h2&fp=firefox&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮 @oneclickvpnkeys • [70-1] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₈₋₂₇
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#🇺🇸 @oneclickvpnkeys • [70-2] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₈₋₂₇
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&headerType=none&insecure=0&security=tls&sni=hk.catxstar.com&type=tcp#🇺🇸 @v2ray1_ng • [119-1] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₉₋₁₀
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?allowInsecure=0&alpn=h2&fp=firefox&insecure=0&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮 @v2ray1_ng • [119-2] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₉₋₁₀
-trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org#🇺🇸 @yaney_01 • [161-1] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₉₋₅₀
-trojan://63db084a-e2ce-46db-9dd6-d4ed2c3d2663@sg01.freeflyingcloud.xyz:35702?sni=sg01.freeflyingcloud.xyz#🇺🇸 @yaney_01 • [161-2] ₁₄₀₅₋₀₉₋₂₀__₀₇₋₂₉₋₅₁
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#🇺🇸 @oneclickvpnkeys • [70-1] ₁₄₀₅₋₀₉₋₂₀__₂₃₋₅₂₋₄₂
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?allowInsecure=0&alpn=h2&fp=firefox&insecure=0&mode=gun&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#🇫🇮 @v2ray1_ng • [119-1] ₁₄₀₅₋₀₉₋₂₀__₂₃₋₅₃₋₅₁
+trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org#🇺🇸 @yaney_01 • [161-1] ₁₄₀₅₋₀₉₋₂₀__₂₃₋₅₄₋₅₃
+trojan://63db084a-e2ce-46db-9dd6-d4ed2c3d2663@sg01.freeflyingcloud.xyz:35702?sni=sg01.freeflyingcloud.xyz#🇺🇸 @yaney_01 • [161-2] ₁₄₀₅₋₀₉₋₂₀__₂₃₋₅₄₋₅₄
